@@ -1,0 +1,6 @@
+com.shoujiduoduo.ringtone | 12 |  | 4ec94080f6114c8fa240eabe7a99456a
+[2025-08-28 21:25:54.845] 08-28 21:25:54.481 18741 18741 I [13473750] [NativeBase]: java_SetCacheConfig({"mEnable":true,"mMaxDurationS":100,"mMaxDirSizeMB":400,"mCacheDir":"/storage/emulated/0/Android/data/com.shoujiduoduo.ringtone/cache/cache/thumb_video/","mCacheFileName":"","mSourceSize":0})
+[2025-08-28 21:25:54.845] 08-28 21:25:54.845 18741 18741 I [13473750] [NativeBase]: java_EnableHardwareDecoder(1)
+[2025-08-28 21:25:54.846] 08-28 21:25:54.846 18741 18741 I [13473750] [NativeBase]: java_GetConfig() = {"referer":"","httpProxy":"","userAgent":"","networkTimeout":15000,"networkRetryCount":2,"maxDelayTime":5000,"maxBufferDuration":50000,"highBufferDuration":3000,"startBufferDuration":500,"bClearShowWhenStop":false,"bEnableTunnelRender":false}
+[2025-08-28 21:25:54.846] 08-28 21:25:54.846 18741 18741 I [13473750] [NativeBase]: java_SetConfig({"referer":"","httpProxy":"","userAgent":"","networkTimeout":15000,"networkRetryCount":2,"maxDelayTime":5000,"maxBufferDuration":50000,"highBufferDuration":3000,"startBufferDuration":200,"bClearShowWhenStop":false,"bEnableTunnelRender":false})
+[2025-08-28 21:25:54.846] 08-28 21:25:54.846 18741 18741 I [13473750] [ApsaraVideoPlayerSaas]: startBuffer:200, highBuffer:3000, maxBuffer:50000, delay:5000
